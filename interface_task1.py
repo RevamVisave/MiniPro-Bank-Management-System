@@ -45,5 +45,13 @@ def show_name():
 b1 = tk.Button(root, text="Submit", font=("Arial", 14), bg="lightblue", command=show_name)
 b1.pack()
 
+#name
+#age 
+#con info
+#address
+#college name
+
+
+
 
 root.mainloop()

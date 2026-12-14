@@ -6,7 +6,7 @@ from tkinter import messagebox
 # They are cleared when the program is closed.
 
 accounts = {}
-next_account_number = 1001
+next_account_number = 404
 
 
 def clear_screen():

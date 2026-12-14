@@ -176,6 +176,7 @@ def exit_app():
         root.destroy()
 
 
+
 # Main window
 root = tk.Tk()
 root.title("Bank Management System")
